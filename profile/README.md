@@ -8,6 +8,10 @@
 
 ### Projects
 
+**[Atomic Streaks](https://atomicstreaks.co)**
+A habit tracker built around who you want to become, not just what you want to do. Every habit belongs to an identity, and streaks, haptics and a little celebration make each check-in feel like a win. [On the App Store](https://apps.apple.com/gb/app/atomic-streaks/id6756895497).
+`React Native` · `Expo` · `NestJS` · `PostgreSQL`
+
 **[Cursus](https://getcursus.app)**
 A free CV builder, UK-first. Exports a print-ready PDF and a plain, ATS-friendly DOCX, so your CV reads well to humans and parsers alike.
 `Next.js` · `NestJS` · `PostgreSQL` · `Prisma`
