@@ -8,15 +8,19 @@
 
 ### Projects
 
-**[Atomic Streaks](https://atomicstreaks.co)**
+**[Atomic Streaks](https://getatomicstreaks.com)**
 A habit tracker built around who you want to become, not just what you want to do. Every habit belongs to an identity, and streaks, haptics and a little celebration make each check-in feel like a win. [On the App Store](https://apps.apple.com/gb/app/atomic-streaks/id6756895497).
 `React Native` · `Expo` · `NestJS` · `PostgreSQL`
 
-**[Cursus](https://getcursus.app)**
+**[Walkthroughs](https://walkthroughs.onelastcommit.dev)**
+Write up a system as one drawn page, talk your team through it, and share it as far as it needs to go.
+`Astro` · `TypeScript` · `PostgreSQL`
+
+**[Cursus](https://cursus.onelastcommit.dev)**
 A free CV builder, UK-first. Exports a print-ready PDF and a plain, ATS-friendly DOCX, so your CV reads well to humans and parsers alike.
 `Next.js` · `NestJS` · `PostgreSQL` · `Prisma`
 
-**[Noctra](https://getnoctra.dev)**
+**[Noctra](https://noctra.onelastcommit.dev)**
 An open-source, self-hosted AI PR runner that lives on a Raspberry Pi. It picks up Linear tickets, works them with the coding agent of your choice, reviews code, and spends spare tokens tidying things up over time. Controlled over Telegram.
 `Go` · `Raspberry Pi` · `Linear` · `Telegram`
 
